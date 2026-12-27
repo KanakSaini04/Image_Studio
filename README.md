@@ -96,6 +96,16 @@ python engine/generate_image.py --prompt "a quiet mountain lake at sunrise" --fo
 - `16:9` — `1024×576`
 - `1:1` — `768×768`
 
+## Documentation
+
+- **[User Manual](docs/MANUAL.md)** — Full setup, PC/phone connection, CLI flags, API reference, and troubleshooting.
+- **[License](LICENSE)** — MIT License.
+
+## Tested Hardware Profile
+
+- **GPU:** NVIDIA GeForce RTX 2050 (4 GB VRAM) with CUDA backend (`--offload-to-cpu --clip-on-cpu --vae-tiling --vae-conv-direct`)
+- **Typical Speed:** ~45s per `576×1024` image at `8` steps (offline)
+
 ## Notes
 
 - Large binaries (`engine/sd_cpp/`), model weights (`engine/models/`), and generated images (`Output/*.png`) are excluded by `.gitignore` so the repository stays fast and clean.
