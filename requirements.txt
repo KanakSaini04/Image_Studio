@@ -1,0 +1,15 @@
+# Image Studio Requirements
+#
+# Core server (dashboard.py, get_phone_url.py, engine/generate_image.py)
+# uses ONLY the Python standard library (Python 3.10+).
+# No pip packages are strictly required to run Image Studio.
+
+# Optional: only needed if regenerating dashboard.ico from scratch
+Pillow>=10.0.0
+
+# External runtime components (NOT installed via pip, excluded by .gitignore):
+# - stable-diffusion.cpp CUDA binary (sd-cli.exe + DLLs) in engine/sd_cpp/
+# - Z-Image-Turbo GGUF models in engine/models/z_image/:
+#     * z_image_turbo-Q3_K.gguf
+#     * Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+#     * ae.safetensors

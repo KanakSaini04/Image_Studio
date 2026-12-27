@@ -1,0 +1,25 @@
+# Generated images & local output
+Output/*.png
+Output/*.jpg
+Output/*.jpeg
+Output/*.webp
+
+# Large offline binaries & models (keep locally, do not push to git)
+engine/models/
+engine/sd_cpp/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Windows local artifacts & shortcuts
+*.lnk
+Microsoft/
+Thumbs.db
+desktop.ini
+
+# Logs & local env
+*.log
+.env
+.venv/
