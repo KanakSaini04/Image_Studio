@@ -98,7 +98,12 @@ python engine/generate_image.py --prompt "a quiet mountain lake at sunrise" --fo
 
 ## Documentation
 
-- **[User Manual](docs/MANUAL.md)** — Full setup, PC/phone connection, CLI flags, API reference, and troubleshooting.
+- **[User Manual](docs/MANUAL.md)** — Setup, PC/phone connection, CLI flags, and troubleshooting.
+- **[SRS](docs/SRS.md)** — Software Requirements Specification (functional & non-functional).
+- **[Architecture](docs/ARCHITECTURE.md)** — Component design, flow diagram, and security notes.
+- **[API Reference](docs/API.md)** — Full JSON endpoint schemas and status codes.
+- **[Changelog](docs/CHANGELOG.md)** — Version history.
+- **[Contributing](CONTRIBUTING.md)** — Coding and git hygiene guidelines.
 - **[License](LICENSE)** — MIT License.
 
 ## Tested Hardware Profile
