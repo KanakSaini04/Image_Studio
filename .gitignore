@@ -23,3 +23,7 @@ desktop.ini
 *.log
 .env
 .venv/
+
+# IDE & Editor settings
+.idea/
+
